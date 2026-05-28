@@ -1,0 +1,347 @@
+{
+  "loadingPage": {
+    "backgroundColor": "#508dca",
+    "backgroundImage": {
+      "visible": false
+    },
+    "loadingGif": {
+      "visible": true,
+      "width": 58,
+      "uri": "configs/loading/images/predefined_loading_1.gif",
+      "height": 29
+    }
+  },
+  "geometryService": "https://utility.arcgisonline.com/arcgis/rest/services/Geometry/GeometryServer",
+  "testTerrain": false,
+  "cesiumNavigation": {
+    "enableZoomControls": false,
+    "enableDistanceLegend": true,
+    "enableCompassOuterRing": false,
+    "coordinates": {
+      "align": "right"
+    },
+    "enableCompass": false
+  },
+  "skin": {
+    "name": "original"
+  },
+  "title": "地理信息开发平台",
+  "isWebTier": false,
+  "wabVersion": "2.19",
+  "isTemplateApp": false,
+  "logo": "images/app-logo.png",
+  "theme": {
+    "sharedTheme": {
+      "isPortalSupport": false,
+      "useHeader": false,
+      "useLogo": false
+    },
+    "name": "LaunchpadTheme",
+    "styles": [
+      "default",
+      "style2",
+      "style3"
+    ],
+    "version": "2.19"
+  },
+  "links": [],
+  "terrain": {
+    "requestMetadata": true,
+    "requestVertexNormals": true,
+    "requestWaterMask": true,
+    "credit": "",
+    "url": ""
+  },
+  "map": {
+    "3D": false,
+    "2D": true,
+    "basemaps": [
+      {
+        "visible": true,
+        "code": "",
+        "maxScale": 0.0,
+        "id": "高德地图（普通地图）",
+        "label": "高德地图（普通地图）",
+        "minScale": 0.0,
+        "type": "gaode",
+        "opacity": 1.0
+      }
+    ],
+    "mapOptions": {
+      "extent": {
+        "ymin": 2249168.0000000005,
+        "xmin": 8116273,
+        "ymax": 7053082,
+        "xmax": 14916111,
+        "spatialReference": {
+          "wkid": 102100
+        }
+      },
+      "slider": false,
+      "backgroundColor": "rgba(255, 255, 255, 1)",
+      "maxZoom": 22,
+      "center": {
+        "orientation": {
+          "heading": 0,
+          "roll": 0,
+          "pitch": -90
+        },
+        "x": 11516192,
+        "y": 4651125,
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "height": 3000000
+      },
+      "range": "rectangle",
+      "minZoom": 1,
+      "isPinchZoom": true,
+      "isPan": true,
+      "minHeight": 0,
+      "isDoubleClickZoom": true,
+      "showLabels": true,
+      "maxHeight": 1215752192,
+      "spin": {
+        "duration": 180,
+        "isSpin": false,
+        "startLon": 0,
+        "speed": 1,
+        "lat": 90,
+        "height": 5000000
+      },
+      "logo": false,
+      "isScrollWheel": true
+    },
+    "position": {
+      "top": 0.0,
+      "left": 0.0,
+      "bottom": 0.0,
+      "right": 0.0
+    },
+    "id": "map"
+  },
+  "widgetOnScreen": {
+    "customWidgets": [],
+    "widgets": [
+      {
+        "panelPosition": {
+          "relativeTo": "map"
+        },
+        "id": "LayerManager",
+        "label": "图层列表",
+        "position": {
+          "top": 20,
+          "relativeTo": "map",
+          "right": 230
+        },
+        "showAtStart": false,
+        "uri": "widgets/LayerManager/Widget",
+        "config": "../apps/899ef69ec4bb4c7aa0761f430c45e988/LayerManager/config.json",
+        "openAtStart": true
+      },
+      {
+        "panelPosition": {
+          "relativeTo": "map"
+        },
+        "id": "HomeButton",
+        "label": "默认范围",
+        "position": {
+          "top": 175,
+          "left": 25,
+          "relativeTo": "map"
+        },
+        "showAtStart": false,
+        "uri": "widgets/HomeButton/Widget",
+        "config": "",
+        "openAtStart": false
+      },
+      {
+        "panelPosition": {
+          "relativeTo": "map"
+        },
+        "id": "MapSwicher",
+        "label": "底图切换",
+        "position": {
+          "top": 215,
+          "left": 25,
+          "relativeTo": "map"
+        },
+        "showAtStart": false,
+        "uri": "widgets/MapSwicher/Widget",
+        "config": "",
+        "openAtStart": false
+      },
+      {
+        "panelPosition": {
+          "relativeTo": "map"
+        },
+        "id": "ZoomSlider",
+        "label": "缩放滑块",
+        "position": {
+          "top": 95,
+          "left": 25,
+          "relativeTo": "map"
+        },
+        "showAtStart": false,
+        "uri": "widgets/ZoomSlider/Widget",
+        "config": "",
+        "openAtStart": false
+      },
+      {
+        "panelPosition": {
+          "relativeTo": "map"
+        },
+        "id": "Scalebar",
+        "label": "比例尺",
+        "position": {
+          "left": 27,
+          "bottom": 25,
+          "relativeTo": "map"
+        },
+        "showAtStart": false,
+        "uri": "widgets/Scalebar/Widget",
+        "config": "../apps/default/Scalebar/config.json",
+        "openAtStart": false
+      },
+      {
+        "panelPosition": {
+          "relativeTo": "map"
+        },
+        "id": "Coordinate",
+        "label": "经纬度",
+        "position": {
+          "left": 20,
+          "bottom": 60,
+          "relativeTo": "map"
+        },
+        "showAtStart": false,
+        "uri": "widgets/Coordinate/Widget",
+        "config": "../apps/default/Coordinate/config.json",
+        "openAtStart": false
+      }
+    ]
+  },
+  "mobileLayout": {
+    "widgetOnScreen": {
+      "widgets": [
+        {
+          "position": {
+            "bottom": 0,
+            "relativeTo": "map",
+            "width": "100%",
+            "height": 40,
+            "zIndex": 0
+          },
+          "uri": "themes/LaunchpadTheme/widgets/AnchorBarController/Widget",
+          "version": "2.19"
+        },
+        {
+          "position": {
+            "top": 20,
+            "right": 20
+          },
+          "uri": "widgets/OverviewMap/Widget",
+          "version": "2.19"
+        },
+        {
+          "position": {
+            "bottom": 160,
+            "relativeTo": "map",
+            "right": 10
+          },
+          "uri": "widgets/ZoomSlider/Widget",
+          "version": "2.19"
+        },
+        {
+          "position": {
+            "bottom": 75,
+            "relativeTo": "map",
+            "right": 10
+          },
+          "uri": "widgets/HomeButton/Widget"
+        },
+        {
+          "position": {
+            "left": 20,
+            "bottom": 60
+          },
+          "uri": "widgets/Coordinate/Widget"
+        },
+        {
+          "position": {
+            "left": 50,
+            "bottom": 70,
+            "relativeTo": "map"
+          },
+          "uri": "widgets/Scalebar/Widget",
+          "version": "2.19"
+        },
+        {
+          "visible": false,
+          "position": {
+            "bottom": 238,
+            "relativeTo": "map",
+            "right": 10
+          },
+          "uri": "widgets/ExtentNavigate/Widget",
+          "version": "2.19"
+        },
+        {
+          "visible": false,
+          "position": {
+            "top": 20,
+            "right": 70
+          },
+          "uri": "widgets/FullScreen/Widget",
+          "version": "2.19"
+        }
+      ]
+    },
+    "map": {
+      "position": {
+        "top": 0,
+        "left": 0,
+        "bottom": 0,
+        "right": 0
+      }
+    },
+    "widgetPool": {
+      "panel": {
+        "uri": "themes/LaunchpadTheme/panels/LaunchpadPanel/Panel"
+      }
+    }
+  },
+  "debug": false,
+  "keepAppState": true,
+  "httpProxy": {
+    "alwaysUseProxy": false,
+    "useProxy": true,
+    "url": "https://stfs.sthj.fs.gdgov.cn/mapgo2D"
+  },
+  "corsEnabledServers": [],
+  "atmosphereSky": false,
+  "lighting": false,
+  "widgetPool": {
+    "groups": [],
+    "panel": {
+      "position": {
+        "relativeTo": "map"
+      },
+      "uri": "themes/LaunchpadTheme/panels/LaunchpadPanel/Panel"
+    },
+    "widgets": []
+  },
+  "initialWidget": {
+    "selectionIndicator": false,
+    "navigation": false
+  },
+  "subtitle": "北京思路创新科技有限公司",
+  "authorizedCrossOriginDomains": [],
+  "dataSource": {
+    "settings": {},
+    "dataSources": {}
+  },
+  "infoWindow": true,
+  "cacheResources": [],
+  "fog": true
+}

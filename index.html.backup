@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>南平市生态环境体检平台-驾驶舱</title>
+    <link rel="shortcut icon" href="/assets/images/favicon.ico" />
+        <link rel="stylesheet" href="/assets/style/style.css">
+    <!-- ElementPlus 样式 -->
+    <link rel="stylesheet" href="https://unpkg.com/element-plus@2.7.0/dist/index.css" />
+    <link rel="stylesheet" href="/assets/style/ths-design.css" />
+
+    <!-- video.js 样式 -->
+    <link rel="stylesheet" href="/resources/video-js.css" />
+    <!-- ThsDesign 样式 -->
+   
+    <!-- 字体图标 -->
+    <link rel="stylesheet" href="/assets/style/font-awesome.min.css">
+    <!-- 自定义主题样式 -->
+    <link rel="stylesheet" href="/assets/style/themes.css" />
+  </head>
+  <body class="蓝色主题">
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

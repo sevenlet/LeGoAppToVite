@@ -1,0 +1,18 @@
+#ELegend_ELegend{
+  transform: scale(0.7);
+}
+
+/* 行政区轮廓高亮 */
+.region-boundary-highlight {
+  filter: drop-shadow(0 0 1px rgba(0, 246, 255, 0.6))
+    drop-shadow(0 0 3px rgba(0, 246, 255, .5))
+    drop-shadow(0 0 4px rgba(0, 246, 255, 0.4))
+    drop-shadow(0 0 5px rgba(0, 246, 255, 0.3))
+    drop-shadow(0 0 6px rgba(0, 246, 255, 0.2));
+}
+
+/* 设置部分图层不接收鼠标事件 */
+#map_风场,
+#map_插值图 {
+  pointer-events: none !important;
+}

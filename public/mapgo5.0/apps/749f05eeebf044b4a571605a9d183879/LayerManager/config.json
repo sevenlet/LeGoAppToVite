@@ -1,0 +1,4487 @@
+{
+  "layers": [
+    {
+      "renderer": {
+        "template": "模板",
+        "模板": {
+          "general": {
+            "normal": {
+              "field": [
+                "level"
+              ],
+              "defaultSymbol": {
+                "esri": {
+                  "outline": {
+                    "color": [
+                      0,
+                      8,
+                      253,
+                      255
+                    ],
+                    "width": 1,
+                    "style": "esriSLSNull",
+                    "type": "esriSLS"
+                  },
+                  "color": [
+                    0,
+                    8,
+                    253,
+                    255
+                  ],
+                  "style": "esriSFSNull",
+                  "type": "esriSFS"
+                }
+              },
+              "classBreakInfos": [
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          69,
+                          56,
+                          216,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        69,
+                        56,
+                        216,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.091,
+                  "alias": "0 - 0.091",
+                  "classMinValue": 0
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          71,
+                          70,
+                          235,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        71,
+                        70,
+                        235,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.182,
+                  "alias": "0.091 - 0.182",
+                  "classMinValue": 0.091
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          44,
+                          135,
+                          248,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        44,
+                        135,
+                        248,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.273,
+                  "alias": "0.182 - 0.273",
+                  "classMinValue": 0.182
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          25,
+                          172,
+                          222,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        25,
+                        172,
+                        222,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.364,
+                  "alias": "0.273 - 0.364",
+                  "classMinValue": 0.273
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          39,
+                          195,
+                          173,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        39,
+                        195,
+                        173,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.455,
+                  "alias": "0.364 - 0.455",
+                  "classMinValue": 0.364
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          94,
+                          205,
+                          116,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        94,
+                        205,
+                        116,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.546,
+                  "alias": "0.455 - 0.546",
+                  "classMinValue": 0.455
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          149,
+                          202,
+                          73,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        149,
+                        202,
+                        73,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.637,
+                  "alias": "0.546 - 0.637",
+                  "classMinValue": 0.546
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          222,
+                          192,
+                          57,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        222,
+                        192,
+                        57,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.728,
+                  "alias": "0.637 - 0.728",
+                  "classMinValue": 0.637
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          255,
+                          197,
+                          53,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        255,
+                        197,
+                        53,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.819,
+                  "alias": "0.728 - 0.819",
+                  "classMinValue": 0.728
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          246,
+                          230,
+                          37,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        246,
+                        230,
+                        37,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 0.91,
+                  "alias": "0.819 - 0.91",
+                  "classMinValue": 0.819
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "outline": {
+                        "color": [
+                          248,
+                          246,
+                          26,
+                          255
+                        ],
+                        "width": 1,
+                        "style": "esriSLSSolid",
+                        "type": "esriSLS"
+                      },
+                      "color": [
+                        248,
+                        246,
+                        26,
+                        255
+                      ],
+                      "style": "esriSFSSolid",
+                      "type": "esriSFS"
+                    }
+                  },
+                  "classMaxValue": 1.5,
+                  "alias": "0.91 - 1",
+                  "classMinValue": 0.91
+                }
+              ],
+              "classNum": 11,
+              "type": "classBreaks"
+            },
+            "cluster": {
+              "renderer": {
+                "minValue": 0,
+                "field": "",
+                "defaultSymbol": {
+                  "esri": {
+                    "outline": {
+                      "color": [
+                        255,
+                        255,
+                        255,
+                        255
+                      ],
+                      "width": 1
+                    },
+                    "color": [
+                      76,
+                      115,
+                      0,
+                      255
+                    ],
+                    "size": 10,
+                    "yoffset": 0,
+                    "xoffset": 0,
+                    "angle": 0,
+                    "style": "esriSMSCircle",
+                    "type": "esriSMS"
+                  }
+                },
+                "classBreakInfos": [
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 50
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 100
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 200
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 9999
+                  }
+                ],
+                "type": "classBreaks"
+              },
+              "maxScale": 0,
+              "maxDistance": 100,
+              "label": {
+                "color": [
+                  78,
+                  78,
+                  78,
+                  255
+                ],
+                "yoffset": 0,
+                "haloSize": 1,
+                "xoffset": 0,
+                "haloColor": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "angle": 0,
+                "keining": true,
+                "type": "esriTS",
+                "font": {
+                  "size": "10px",
+                  "weight": "none",
+                  "style": "none",
+                  "family": "微软雅黑",
+                  "decoration": "none"
+                }
+              },
+              "enabled": false
+            }
+          },
+          "heatmap": {
+            "activeColored": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(99, 171, 102, 0.95) 32.29%, rgba(243, 226, 43, 0.95) 68.15%, rgba(254, 18, 3, 0.95) 100%)",
+            "maxPixelIntensity": 10,
+            "minPixelIntensity": 0,
+            "field": "",
+            "blurRadius": 6,
+            "colorStops": [
+              {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "ratio": 0
+              },
+              {
+                "color": [
+                  99,
+                  171,
+                  102,
+                  244
+                ],
+                "ratio": 0.3
+              },
+              {
+                "color": [
+                  243,
+                  226,
+                  43,
+                  242
+                ],
+                "ratio": 0.6
+              },
+              {
+                "color": [
+                  254,
+                  18,
+                  3,
+                  242
+                ],
+                "ratio": 0.9
+              }
+            ],
+            "type": "heatmap"
+          },
+          "renderer": "general"
+        }
+      },
+      "code": "",
+      "displayName": "等值面",
+      "tooltip": {
+        "yoffset": 3,
+        "show": true,
+        "xoffset": 2,
+        "style": {
+          "backgroundColor": "rgba(0,0,0,0.5)",
+          "fontFamily": "微软雅黑",
+          "color": "rgba(255,255,255,1)",
+          "fontSize": "14px",
+          "textDecoration": "none",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "maxWidth": "120px"
+        },
+        "content": "${level}"
+      },
+      "description": "",
+      "isLoadData": false,
+      "type": "Vector",
+      "highlight": {
+        "template": "模板",
+        "模板": {
+          "renderer": {
+            "symbol": {
+              "esri": {
+                "outline": {
+                  "color": [
+                    110,
+                    110,
+                    110,
+                    255
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid",
+                  "type": "esriSLS"
+                },
+                "color": [
+                  115,
+                  76,
+                  0,
+                  255
+                ],
+                "stylePreviewImgUrl": "",
+                "styleData": {
+                  "styleDesc": "",
+                  "styleType": "ESRI",
+                  "stylePreviewImgUrl": "",
+                  "geomType": "polygon",
+                  "styleName": "",
+                  "styleJson": "{\"description\":\"\",\"geometry\":\"polygon\",\"point\":{\"pointType\":\"filledDot\",\"image\":{\"uploadIcon\":\"\",\"iconName\":\"\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriPMS\\\",\\\"url\\\":\\\"\\\",\\\"contentType\\\":\\\"image/png\\\",\\\"width\\\":19.5,\\\"height\\\":19.5,\\\"angle\\\":0,\\\"xoffset\\\":0,\\\"yoffset\\\":0}\"},\"filledDot\":{\"styleType\":\"esriSMSCircle\",\"color\":\"rgba(76, 115, 0, 255)\",\"size\":10,\"jsonSettings\":\"{\\\"type\\\":\\\"esriSMS\\\",\\\"style\\\":\\\"esriSMSCircle\\\",\\\"color\\\":[76,115,0,255],\\\"size\\\":10,\\\"angle\\\":0,\\\"xoffset\\\":0,\\\"yoffset\\\":0,\\\"outline\\\":{\\\"color\\\":[255,255,255,255],\\\"width\\\":1}}\"}},\"line\":{\"LineType\":\"esriSLSSolid\",\"width\":1,\"color\":\"rgba(115, 76, 0, 255)\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriSLS\\\",\\\"style\\\":\\\"esriSLSSolid\\\",\\\"color\\\":[115,76,0,255],\\\"width\\\":1}\"},\"polygon\":{\"LineType\":\"esriSLSSolid\",\"width\":1,\"lineColor\":\"rgba(115, 76, 0, 255)\",\"fillStyle\":\"esriSFSSolid\",\"fillColor\":\"rgba(115, 76, 0, 255)\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriSFS\\\",\\\"style\\\":\\\"esriSFSSolid\\\",\\\"color\\\":[115,76,0,255],\\\"outline\\\":{\\\"type\\\":\\\"esriSLS\\\",\\\"style\\\":\\\"esriSLSSolid\\\",\\\"color\\\":[110,110,110,255],\\\"width\\\":1}}\"}}"
+                },
+                "style": "esriSFSSolid",
+                "styleName": "",
+                "type": "esriSFS"
+              }
+            },
+            "type": "simple"
+          },
+          "eventTypes": [
+            "click"
+          ]
+        }
+      },
+      "useFeatureRenderer": true,
+      "joinInfo": {
+        "joinField": "",
+        "inField": "",
+        "dataSource": {
+          "request": {
+            "cache": true,
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "data": "",
+          "type": "API",
+          "params": {},
+          "token": {
+            "request": {
+              "cache": true,
+              "data": "",
+              "datatype": "json",
+              "type": "GET"
+            },
+            "path": "",
+            "fieldName": "",
+            "code": "",
+            "data": "",
+            "params": {}
+          }
+        }
+      },
+      "layerInfo": {
+        "identifier": "",
+        "tileMatrixSet": "",
+        "serviceMode": "RESTful",
+        "format": "",
+        "style": ""
+      },
+      "id": "contourMap",
+      "minScale": 0,
+      "showInLayerList": true,
+      "visible": false,
+      "maxScale": 0,
+      "index": 7,
+      "label": {
+        "symbol": {
+          "kerning": true,
+          "color": [
+            67,
+            71,
+            60,
+            255
+          ],
+          "yoffset": 0,
+          "haloSize": 2,
+          "xoffset": 0,
+          "haloColor": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "angle": 0,
+          "type": "esriTS",
+          "font": {
+            "size": "14px",
+            "weight": "bold",
+            "style": "none",
+            "family": "微软雅黑",
+            "decoration": "none"
+          }
+        },
+        "maxScale": 0,
+        "show": false,
+        "minScale": 0,
+        "labelExpressionInfo": {
+          "expression": "$feature.level"
+        },
+        "labelPlacement": "above-after"
+      },
+      "tags": "",
+      "visibleLayers": [],
+      "popup": {
+        "yoffset": 0,
+        "show": false,
+        "width": 200,
+        "xoffset": 0,
+        "autoAdjust": true,
+        "theme": "default",
+        "title": "",
+        "content": "",
+        "height": 200
+      },
+      "serviceMode": "RESTful",
+      "visibleLayer": "",
+      "opacity": 1,
+      "dataSource": {
+        "path": "",
+        "request": {
+          "cache": true,
+          "datatype": "json",
+          "type": "GET"
+        },
+        "xField": "pointLongitude",
+        "data": "https://stfs.sthj.fs.gdgov.cn/simulated_geojson_file/${surfaceFileName}.json",
+        "yField": "pointLatitude",
+        "zField": "height",
+        "params": {
+          "surfaceFileName": ""
+        },
+        "type": "GeoJSON",
+        "url": "https://stfs.sthj.fs.gdgov.cn/simulated_geojson_file/${surfaceFileName}.json",
+        "token": {
+          "path": "",
+          "request": {
+            "cache": true,
+            "data": "",
+            "datatype": "json",
+            "type": "GET"
+          },
+          "fieldName": "",
+          "code": "",
+          "data": "",
+          "params": {}
+        }
+      },
+      "geometryType": "polygon"
+    },
+    {
+      "renderer": {
+        "template": "模板",
+        "模板": {
+          "general": {
+            "normal": {
+              "field": [
+                "level"
+              ],
+              "defaultSymbol": {
+                "esri": {
+                  "color": [
+                    115,
+                    76,
+                    0,
+                    255
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid",
+                  "type": "esriSLS"
+                }
+              },
+              "classBreakInfos": [
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        255,
+                        255,
+                        204,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.014,
+                  "alias": "0-0.014",
+                  "classMinValue": 0
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        255,
+                        237,
+                        160,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.028,
+                  "alias": "0.014-0.028",
+                  "classMinValue": 0.014
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        254,
+                        217,
+                        118,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.042,
+                  "alias": "0.028-0.042",
+                  "classMinValue": 0.028
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        254,
+                        178,
+                        76,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.056,
+                  "alias": "0.042-0.056",
+                  "classMinValue": 0.042
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        253,
+                        141,
+                        60,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.07,
+                  "alias": "0.056-0.07",
+                  "classMinValue": 0.056
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        252,
+                        78,
+                        42,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.084,
+                  "alias": "0.07-0.084",
+                  "classMinValue": 0.07
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        227,
+                        26,
+                        28,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.098,
+                  "alias": "0.084-0.098",
+                  "classMinValue": 0.084
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        189,
+                        0,
+                        38,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.112,
+                  "alias": "0.098-0.112",
+                  "classMinValue": 0.098
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        128,
+                        0,
+                        38,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.126,
+                  "alias": "0.112-0.126",
+                  "classMinValue": 0.112
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        72,
+                        7,
+                        18,
+                        255
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.14,
+                  "alias": "0.126-0.14",
+                  "classMinValue": 0.126
+                }
+              ],
+              "classNum": 10,
+              "type": "classBreaks"
+            },
+            "cluster": {
+              "renderer": {
+                "minValue": 0,
+                "field": "",
+                "defaultSymbol": {
+                  "esri": {
+                    "outline": {
+                      "color": [
+                        255,
+                        255,
+                        255,
+                        255
+                      ],
+                      "width": 1
+                    },
+                    "color": [
+                      76,
+                      115,
+                      0,
+                      255
+                    ],
+                    "size": 10,
+                    "yoffset": 0,
+                    "xoffset": 0,
+                    "angle": 0,
+                    "style": "esriSMSCircle",
+                    "type": "esriSMS"
+                  }
+                },
+                "classBreakInfos": [
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 50
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 100
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 200
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 9999
+                  }
+                ],
+                "type": "classBreaks"
+              },
+              "maxScale": 0,
+              "maxDistance": 100,
+              "label": {
+                "color": [
+                  78,
+                  78,
+                  78,
+                  255
+                ],
+                "yoffset": 0,
+                "haloSize": 1,
+                "xoffset": 0,
+                "haloColor": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "angle": 0,
+                "keining": true,
+                "type": "esriTS",
+                "font": {
+                  "size": "10px",
+                  "weight": "none",
+                  "style": "none",
+                  "family": "微软雅黑",
+                  "decoration": "none"
+                }
+              },
+              "enabled": false
+            }
+          },
+          "heatmap": {
+            "activeColored": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(99, 171, 102, 0.95) 32.29%, rgba(243, 226, 43, 0.95) 68.15%, rgba(254, 18, 3, 0.95) 100%)",
+            "maxPixelIntensity": 10,
+            "minPixelIntensity": 0,
+            "field": "",
+            "blurRadius": 6,
+            "colorStops": [
+              {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "ratio": 0
+              },
+              {
+                "color": [
+                  99,
+                  171,
+                  102,
+                  244
+                ],
+                "ratio": 0.3
+              },
+              {
+                "color": [
+                  243,
+                  226,
+                  43,
+                  242
+                ],
+                "ratio": 0.6
+              },
+              {
+                "color": [
+                  254,
+                  18,
+                  3,
+                  242
+                ],
+                "ratio": 0.9
+              }
+            ],
+            "type": "heatmap"
+          },
+          "renderer": "general"
+        }
+      },
+      "code": "",
+      "displayName": "等值线-副本",
+      "tooltip": {
+        "yoffset": 3,
+        "show": true,
+        "xoffset": 2,
+        "style": {
+          "backgroundColor": "rgba(0,0,0,0.5)",
+          "fontFamily": "微软雅黑",
+          "color": "rgba(255,255,255,1)",
+          "fontSize": "14px",
+          "textDecoration": "none",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "maxWidth": "120px"
+        },
+        "content": "${level}"
+      },
+      "description": "",
+      "isLoadData": false,
+      "type": "Vector",
+      "highlight": {
+        "template": "模板",
+        "模板": {
+          "renderer": {
+            "symbol": {
+              "esri": {
+                "color": [
+                  115,
+                  76,
+                  0,
+                  255
+                ],
+                "stylePreviewImgUrl": "",
+                "width": 1,
+                "styleData": {
+                  "styleDesc": "",
+                  "styleType": "ESRI",
+                  "stylePreviewImgUrl": "",
+                  "geomType": "line",
+                  "styleName": "",
+                  "styleJson": "{\"description\":\"\",\"geometry\":\"line\",\"point\":{\"pointType\":\"filledDot\",\"image\":{\"uploadIcon\":\"\",\"iconName\":\"\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriPMS\\\",\\\"url\\\":\\\"\\\",\\\"contentType\\\":\\\"image/png\\\",\\\"width\\\":19.5,\\\"height\\\":19.5,\\\"angle\\\":0,\\\"xoffset\\\":0,\\\"yoffset\\\":0}\"},\"filledDot\":{\"styleType\":\"esriSMSCircle\",\"color\":\"rgba(76, 115, 0, 255)\",\"size\":10,\"jsonSettings\":\"{\\\"type\\\":\\\"esriSMS\\\",\\\"style\\\":\\\"esriSMSCircle\\\",\\\"color\\\":[76,115,0,255],\\\"size\\\":10,\\\"angle\\\":0,\\\"xoffset\\\":0,\\\"yoffset\\\":0,\\\"outline\\\":{\\\"color\\\":[255,255,255,255],\\\"width\\\":1}}\"}},\"line\":{\"LineType\":\"esriSLSSolid\",\"width\":1,\"color\":\"rgba(115, 76, 0, 255)\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriSLS\\\",\\\"style\\\":\\\"esriSLSSolid\\\",\\\"color\\\":[115,76,0,255],\\\"width\\\":1}\"},\"polygon\":{\"LineType\":\"esriSLSSolid\",\"width\":1,\"lineColor\":\"rgba(115, 76, 0, 255)\",\"fillStyle\":\"esriSFSSolid\",\"fillColor\":\"rgba(115, 76, 0, 255)\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriSFS\\\",\\\"style\\\":\\\"esriSFSSolid\\\",\\\"color\\\":[115,76,0,255],\\\"outline\\\":{\\\"type\\\":\\\"esriSLS\\\",\\\"style\\\":\\\"esriSLSSolid\\\",\\\"color\\\":[110,110,110,255],\\\"width\\\":1}}\"}}"
+                },
+                "style": "esriSLSSolid",
+                "styleName": "",
+                "type": "esriSLS"
+              }
+            },
+            "type": "simple"
+          },
+          "eventTypes": [
+            "click"
+          ]
+        }
+      },
+      "useFeatureRenderer": true,
+      "joinInfo": {
+        "joinField": "",
+        "inField": "",
+        "dataSource": {
+          "request": {
+            "cache": true,
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "data": "",
+          "type": "API",
+          "params": {},
+          "token": {
+            "request": {
+              "cache": true,
+              "data": "",
+              "datatype": "json",
+              "type": "GET"
+            },
+            "path": "",
+            "fieldName": "",
+            "code": "",
+            "data": "",
+            "params": {}
+          }
+        }
+      },
+      "layerInfo": {
+        "identifier": "",
+        "tileMatrixSet": "",
+        "serviceMode": "RESTful",
+        "format": "",
+        "style": ""
+      },
+      "id": "contourLine_1",
+      "minScale": 0,
+      "showInLayerList": true,
+      "visible": false,
+      "maxScale": 0,
+      "index": 5,
+      "label": {
+        "symbol": {
+          "kerning": true,
+          "color": [
+            67,
+            71,
+            60,
+            255
+          ],
+          "yoffset": 0,
+          "haloSize": 2,
+          "xoffset": 0,
+          "haloColor": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "angle": 0,
+          "type": "esriTS",
+          "font": {
+            "size": "14px",
+            "weight": "bold",
+            "style": "none",
+            "family": "微软雅黑",
+            "decoration": "none"
+          }
+        },
+        "maxScale": 0,
+        "show": true,
+        "minScale": 0,
+        "labelExpressionInfo": {
+          "expression": "$feature.level"
+        },
+        "labelPlacement": "above-after"
+      },
+      "tags": "",
+      "visibleLayers": [],
+      "popup": {
+        "yoffset": 0,
+        "show": false,
+        "width": 200,
+        "xoffset": 0,
+        "autoAdjust": true,
+        "theme": "default",
+        "title": "",
+        "content": "",
+        "height": 200
+      },
+      "serviceMode": "RESTful",
+      "visibleLayer": "",
+      "opacity": 1,
+      "dataSource": {
+        "path": "",
+        "request": {
+          "cache": true,
+          "datatype": "json",
+          "type": "GET"
+        },
+        "xField": "pointLongitude",
+        "data": "https://stfs.sthj.fs.gdgov.cn/data/440600/${date}.json",
+        "yField": "pointLatitude",
+        "zField": "height",
+        "params": {},
+        "type": "GeoJSON",
+        "url": "https://stfs.sthj.fs.gdgov.cn/data/440600/${date}.json",
+        "token": {
+          "path": "",
+          "request": {
+            "cache": true,
+            "data": "",
+            "datatype": "json",
+            "type": "GET"
+          },
+          "fieldName": "",
+          "code": "",
+          "data": "",
+          "params": {}
+        }
+      },
+      "geometryType": "line"
+    },
+    {
+      "renderer": {
+        "template": "模板",
+        "模板": {
+          "general": {
+            "normal": {
+              "symbol": {
+                "esri": {
+                  "outline": {
+                    "color": [
+                      255,
+                      255,
+                      255,
+                      255
+                    ],
+                    "width": 1
+                  },
+                  "color": [
+                    76,
+                    115,
+                    0,
+                    255
+                  ],
+                  "size": 10,
+                  "yoffset": 0,
+                  "xoffset": 0,
+                  "angle": 0,
+                  "style": "esriSMSCircle",
+                  "type": "esriSMS"
+                }
+              },
+              "type": "simple"
+            },
+            "cluster": {
+              "renderer": {
+                "minValue": 0,
+                "field": "",
+                "defaultSymbol": {
+                  "esri": {
+                    "outline": {
+                      "color": [
+                        255,
+                        255,
+                        255,
+                        255
+                      ],
+                      "width": 1
+                    },
+                    "color": [
+                      76,
+                      115,
+                      0,
+                      255
+                    ],
+                    "size": 10,
+                    "yoffset": 0,
+                    "xoffset": 0,
+                    "angle": 0,
+                    "style": "esriSMSCircle",
+                    "type": "esriSMS"
+                  }
+                },
+                "classBreakInfos": [
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 50
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 100
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 200
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 9999
+                  }
+                ],
+                "type": "classBreaks"
+              },
+              "maxScale": 0,
+              "maxDistance": 100,
+              "label": {
+                "color": [
+                  78,
+                  78,
+                  78,
+                  255
+                ],
+                "yoffset": 0,
+                "haloSize": 1,
+                "xoffset": 0,
+                "haloColor": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "angle": 0,
+                "keining": true,
+                "type": "esriTS",
+                "font": {
+                  "size": "10px",
+                  "weight": "none",
+                  "style": "none",
+                  "family": "微软雅黑",
+                  "decoration": "none"
+                }
+              },
+              "enabled": false
+            }
+          },
+          "heatmap": {
+            "activeColored": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(99, 171, 102, 0.95) 32.29%, rgba(243, 226, 43, 0.95) 68.15%, rgba(254, 18, 3, 0.95) 100%)",
+            "maxPixelIntensity": 10,
+            "minPixelIntensity": 0,
+            "field": "",
+            "blurRadius": 6,
+            "colorStops": [
+              {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "ratio": 0
+              },
+              {
+                "color": [
+                  99,
+                  171,
+                  102,
+                  244
+                ],
+                "ratio": 0.3
+              },
+              {
+                "color": [
+                  243,
+                  226,
+                  43,
+                  242
+                ],
+                "ratio": 0.6
+              },
+              {
+                "color": [
+                  254,
+                  18,
+                  3,
+                  242
+                ],
+                "ratio": 0.9
+              }
+            ],
+            "type": "heatmap"
+          },
+          "renderer": "general"
+        }
+      },
+      "code": "",
+      "displayName": "边界",
+      "tooltip": {
+        "yoffset": 3,
+        "show": false,
+        "xoffset": 2,
+        "style": {
+          "backgroundColor": "rgba(0,0,0,0.5)",
+          "fontFamily": "微软雅黑",
+          "color": "rgba(255,255,255,1)",
+          "fontSize": "14px",
+          "textDecoration": "none",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "maxWidth": "120px"
+        },
+        "content": ""
+      },
+      "description": "",
+      "isLoadData": true,
+      "type": "Image",
+      "highlight": {
+        "template": "模板",
+        "模板": {
+          "renderer": {
+            "symbol": {
+              "esri": {
+                "outline": {
+                  "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                  ],
+                  "width": 1
+                },
+                "color": [
+                  76,
+                  115,
+                  0,
+                  255
+                ],
+                "size": 10,
+                "yoffset": 0,
+                "xoffset": 0,
+                "angle": 0,
+                "style": "esriSMSCircle",
+                "type": "esriSMS"
+              }
+            },
+            "type": "simple"
+          },
+          "eventTypes": [
+            "click"
+          ]
+        }
+      },
+      "useFeatureRenderer": true,
+      "joinInfo": {
+        "joinField": "",
+        "inField": "",
+        "dataSource": {
+          "request": {
+            "cache": true,
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "data": "",
+          "type": "API",
+          "params": {},
+          "token": {
+            "request": {
+              "cache": true,
+              "data": "",
+              "datatype": "json",
+              "type": "GET"
+            },
+            "path": "",
+            "fieldName": "",
+            "code": "",
+            "data": "",
+            "params": {}
+          }
+        }
+      },
+      "layerInfo": {
+        "identifier": "",
+        "tileMatrixSet": "",
+        "serviceMode": "RESTful",
+        "format": "",
+        "style": ""
+      },
+      "id": "边界",
+      "minScale": 0,
+      "showInLayerList": true,
+      "visible": true,
+      "maxScale": 0,
+      "index": 11,
+      "label": {
+        "symbol": {
+          "kerning": true,
+          "color": [
+            151,
+            244,
+            11,
+            255
+          ],
+          "yoffset": 0,
+          "haloSize": 2,
+          "xoffset": 0,
+          "haloColor": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "angle": 0,
+          "type": "esriTS",
+          "font": {
+            "size": "14px",
+            "weight": "none",
+            "style": "none",
+            "family": "微软雅黑",
+            "decoration": "none"
+          }
+        },
+        "maxScale": 0,
+        "show": false,
+        "minScale": 0,
+        "labelExpressionInfo": {
+          "expression": ""
+        },
+        "labelPlacement": "below-center"
+      },
+      "tags": "",
+      "visibleLayers": [],
+      "popup": {
+        "yoffset": 0,
+        "show": false,
+        "width": 200,
+        "xoffset": 0,
+        "autoAdjust": true,
+        "theme": "default",
+        "title": "",
+        "content": "",
+        "height": 200
+      },
+      "serviceMode": "RESTful",
+      "visibleLayer": "",
+      "opacity": 1,
+      "dataSource": {
+        "extent": {
+          "ymin": 2583327.45579,
+          "xmin": 12457719.5964,
+          "ymax": 2707680.45533,
+          "xmax": 12675168.7703,
+          "spatialReference": {
+            "wkid": 102100
+          }
+        },
+        "path": "",
+        "request": {
+          "cache": true,
+          "datatype": "json",
+          "type": "GET"
+        },
+        "xField": "",
+        "data": "",
+        "yField": "",
+        "params": {},
+        "type": "Image",
+        "url": "../files/d4ad9207fa324e8283df3d067305c417.png",
+        "token": {
+          "request": {
+            "cache": true,
+            "data": "",
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "fieldName": "",
+          "code": "",
+          "data": "",
+          "params": {}
+        }
+      },
+      "geometryType": "point"
+    },
+    {
+      "renderer": {
+        "template": "模板",
+        "模板": {
+          "general": {
+            "normal": {
+              "symbol": {
+                "esri": {
+                  "yoffset": 0,
+                  "width": 28,
+                  "xoffset": 0,
+                  "angle": 0,
+                  "type": "esriPMS",
+                  "contentType": "image/png",
+                  "url": "../images/layer/default-icon.png",
+                  "height": 28
+                }
+              },
+              "type": "simple"
+            },
+            "cluster": {
+              "renderer": {
+                "minValue": 0,
+                "field": "",
+                "defaultSymbol": {
+                  "esri": {
+                    "yoffset": 0,
+                    "width": 50,
+                    "xoffset": 0,
+                    "angle": 0,
+                    "type": "esriPMS",
+                    "contentType": "image/png",
+                    "url": "../icons/5f01a2a412e74a2b8d38d2e1715ca5cc_m1.png",
+                    "height": 50
+                  }
+                },
+                "classBreakInfos": [
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 50,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/5f01a2a412e74a2b8d38d2e1715ca5cc_m1.png",
+                        "height": 50
+                      }
+                    },
+                    "classMaxValue": 9
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 56,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/4f14fb2f445c437584a58f5443aad382_m2.png",
+                        "height": 56
+                      }
+                    },
+                    "classMaxValue": 99
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 66,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/f04577ddcb7d4937b0a74e4e080a4ca4_m5.png",
+                        "height": 66
+                      }
+                    },
+                    "classMaxValue": 999
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 78,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/c721aa78e7ca4b12bae33c1b6c627589_m4.png",
+                        "height": 78
+                      }
+                    },
+                    "classMaxValue": 9999
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 90,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/4f7513fd4aa14fc989f7690470c1fb70_m3.png",
+                        "height": 90
+                      }
+                    },
+                    "classMaxValue": 99999
+                  }
+                ],
+                "type": "classBreaks"
+              },
+              "maxScale": 0,
+              "maxDistance": 20,
+              "label": {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "yoffset": 0,
+                "haloSize": 1,
+                "xoffset": 0,
+                "haloColor": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "angle": 0,
+                "keining": true,
+                "type": "esriTS",
+                "font": {
+                  "size": "12px",
+                  "weight": "bold",
+                  "style": "none",
+                  "family": "微软雅黑",
+                  "decoration": "none"
+                }
+              },
+              "enabled": false
+            }
+          },
+          "heatmap": {
+            "activeColored": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(99, 171, 102, 0.95) 32.29%, rgba(243, 226, 43, 0.95) 68.15%, rgba(254, 18, 3, 0.95) 100%)",
+            "maxPixelIntensity": 10,
+            "minPixelIntensity": 0,
+            "field": "",
+            "blurRadius": 6,
+            "colorStops": [
+              {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "ratio": 0
+              },
+              {
+                "color": [
+                  99,
+                  171,
+                  102,
+                  244
+                ],
+                "ratio": 0.3
+              },
+              {
+                "color": [
+                  243,
+                  226,
+                  43,
+                  242
+                ],
+                "ratio": 0.6
+              },
+              {
+                "color": [
+                  254,
+                  18,
+                  3,
+                  242
+                ],
+                "ratio": 0.9
+              }
+            ],
+            "type": "heatmap"
+          },
+          "renderer": "general"
+        }
+      },
+      "code": "",
+      "displayName": "图层1",
+      "tooltip": {
+        "yoffset": 3,
+        "show": false,
+        "xoffset": 2,
+        "style": {
+          "backgroundColor": "rgba(0,0,0,0.5)",
+          "fontFamily": "微软雅黑",
+          "color": "rgba(255,255,255,1)",
+          "fontSize": "14px",
+          "textDecoration": "none",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "maxWidth": "120px"
+        },
+        "content": ""
+      },
+      "description": "",
+      "isLoadData": true,
+      "type": "Vector",
+      "highlight": {
+        "template": "模板",
+        "模板": {
+          "renderer": {
+            "symbol": {
+              "esri": {
+                "outline": {
+                  "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                  ],
+                  "width": 1
+                },
+                "color": [
+                  76,
+                  115,
+                  0,
+                  255
+                ],
+                "size": 10,
+                "yoffset": 0,
+                "xoffset": 0,
+                "angle": 0,
+                "style": "esriSMSCircle",
+                "type": "esriSMS"
+              }
+            },
+            "type": "simple"
+          },
+          "eventTypes": [
+            "click"
+          ]
+        }
+      },
+      "useFeatureRenderer": true,
+      "joinInfo": {
+        "joinField": "",
+        "inField": "",
+        "dataSource": {
+          "request": {
+            "cache": true,
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "data": "",
+          "type": "API",
+          "params": {},
+          "token": {
+            "request": {
+              "cache": true,
+              "data": "",
+              "datatype": "json",
+              "type": "GET"
+            },
+            "path": "",
+            "fieldName": "",
+            "code": "",
+            "data": "",
+            "params": {}
+          }
+        }
+      },
+      "layerInfo": {
+        "identifier": "",
+        "tileMatrixSet": "",
+        "serviceMode": "RESTful",
+        "format": "",
+        "style": ""
+      },
+      "id": "图层1",
+      "minScale": 0,
+      "showInLayerList": true,
+      "visible": false,
+      "maxScale": 0,
+      "index": 6,
+      "label": {
+        "symbol": {
+          "kerning": true,
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "yoffset": 0,
+          "haloSize": 1,
+          "xoffset": 0,
+          "haloColor": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "angle": 0,
+          "type": "esriTS",
+          "font": {
+            "size": "14px",
+            "weight": "bold",
+            "style": "none",
+            "family": "微软雅黑",
+            "decoration": "none"
+          }
+        },
+        "maxScale": 0,
+        "show": false,
+        "minScale": 0,
+        "labelExpressionInfo": {
+          "expression": ""
+        },
+        "labelPlacement": "below-center"
+      },
+      "tags": "",
+      "visibleLayers": [],
+      "popup": {
+        "yoffset": 0,
+        "show": false,
+        "width": 200,
+        "xoffset": 0,
+        "autoAdjust": true,
+        "theme": "default",
+        "title": "",
+        "content": "",
+        "height": 200
+      },
+      "serviceMode": "RESTful",
+      "visibleLayer": "",
+      "opacity": 1,
+      "dataSource": {
+        "path": "",
+        "request": {
+          "features": [],
+          "type": "FeatureCollection"
+        },
+        "xField": "longitude",
+        "data": {
+          "features": [
+            {
+              "geometry": {
+                "coordinates": [
+                  113.041476707,
+                  23.1293239790001
+                ],
+                "type": "Point"
+              },
+              "id": 1,
+              "type": "Feature"
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  113.041592613,
+                  23.129324684
+                ],
+                "type": "Point"
+              },
+              "id": 2,
+              "type": "Feature"
+            }
+          ],
+          "type": "FeatureCollection"
+        },
+        "yField": "latitude",
+        "zField": "height",
+        "params": {},
+        "type": "GeoJSON",
+        "url": "",
+        "token": {
+          "path": "",
+          "request": {
+            "cache": true,
+            "data": "",
+            "datatype": "json",
+            "type": "GET"
+          },
+          "fieldName": "",
+          "code": "",
+          "data": "",
+          "params": {}
+        }
+      },
+      "geometryType": "point"
+    },
+    {
+      "renderer": {
+        "template": "模板",
+        "模板": {
+          "general": {
+            "normal": {
+              "symbol": {
+                "esri": {
+                  "outline": {
+                    "color": [
+                      154,
+                      217,
+                      217,
+                      255
+                    ],
+                    "width": 1,
+                    "style": "esriSLSSolid",
+                    "type": "esriSLS"
+                  },
+                  "color": [
+                    140,
+                    227,
+                    220,
+                    100
+                  ],
+                  "style": "esriSFSSolid",
+                  "type": "esriSFS"
+                }
+              },
+              "type": "simple"
+            },
+            "cluster": {
+              "renderer": {
+                "minValue": 0,
+                "field": "",
+                "defaultSymbol": {
+                  "esri": {
+                    "yoffset": 0,
+                    "width": 50,
+                    "xoffset": 0,
+                    "angle": 0,
+                    "type": "esriPMS",
+                    "contentType": "image/png",
+                    "url": "../icons/5f01a2a412e74a2b8d38d2e1715ca5cc_m1.png",
+                    "height": 50
+                  }
+                },
+                "classBreakInfos": [
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 50,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/5f01a2a412e74a2b8d38d2e1715ca5cc_m1.png",
+                        "height": 50
+                      }
+                    },
+                    "classMaxValue": 9
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 56,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/4f14fb2f445c437584a58f5443aad382_m2.png",
+                        "height": 56
+                      }
+                    },
+                    "classMaxValue": 99
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 66,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/f04577ddcb7d4937b0a74e4e080a4ca4_m5.png",
+                        "height": 66
+                      }
+                    },
+                    "classMaxValue": 999
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 78,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/c721aa78e7ca4b12bae33c1b6c627589_m4.png",
+                        "height": 78
+                      }
+                    },
+                    "classMaxValue": 9999
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "yoffset": 0,
+                        "width": 90,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "type": "esriPMS",
+                        "contentType": "image/png",
+                        "url": "../icons/4f7513fd4aa14fc989f7690470c1fb70_m3.png",
+                        "height": 90
+                      }
+                    },
+                    "classMaxValue": 99999
+                  }
+                ],
+                "type": "classBreaks"
+              },
+              "maxScale": 0,
+              "maxDistance": 20,
+              "label": {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "yoffset": 0,
+                "haloSize": 1,
+                "xoffset": 0,
+                "haloColor": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "angle": 0,
+                "keining": true,
+                "type": "esriTS",
+                "font": {
+                  "size": "12px",
+                  "weight": "bold",
+                  "style": "none",
+                  "family": "微软雅黑",
+                  "decoration": "none"
+                }
+              },
+              "enabled": false
+            }
+          },
+          "heatmap": {
+            "activeColored": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(99, 171, 102, 0.95) 32.29%, rgba(243, 226, 43, 0.95) 68.15%, rgba(254, 18, 3, 0.95) 100%)",
+            "maxPixelIntensity": 10,
+            "minPixelIntensity": 0,
+            "field": "",
+            "blurRadius": 6,
+            "colorStops": [
+              {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "ratio": 0
+              },
+              {
+                "color": [
+                  99,
+                  171,
+                  102,
+                  244
+                ],
+                "ratio": 0.3
+              },
+              {
+                "color": [
+                  243,
+                  226,
+                  43,
+                  242
+                ],
+                "ratio": 0.6
+              },
+              {
+                "color": [
+                  254,
+                  18,
+                  3,
+                  242
+                ],
+                "ratio": 0.9
+              }
+            ],
+            "type": "heatmap"
+          },
+          "renderer": "general"
+        }
+      },
+      "code": "",
+      "displayName": "预警点位",
+      "tooltip": {
+        "yoffset": 3,
+        "show": false,
+        "xoffset": 2,
+        "style": {
+          "backgroundColor": "rgba(0,0,0,0.5)",
+          "fontFamily": "微软雅黑",
+          "color": "rgba(255,255,255,1)",
+          "fontSize": "14px",
+          "textDecoration": "none",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "maxWidth": "120px"
+        },
+        "content": ""
+      },
+      "description": "",
+      "isLoadData": true,
+      "type": "Vector",
+      "highlight": {
+        "template": "模板",
+        "模板": {
+          "renderer": {
+            "symbol": {
+              "esri": {
+                "outline": {
+                  "color": [
+                    110,
+                    110,
+                    110,
+                    255
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid",
+                  "type": "esriSLS"
+                },
+                "color": [
+                  115,
+                  76,
+                  0,
+                  255
+                ],
+                "stylePreviewImgUrl": "",
+                "styleData": {
+                  "styleDesc": "",
+                  "styleType": "ESRI",
+                  "stylePreviewImgUrl": "",
+                  "geomType": "polygon",
+                  "styleName": "",
+                  "styleJson": "{\"description\":\"\",\"geometry\":\"polygon\",\"point\":{\"pointType\":\"filledDot\",\"image\":{\"uploadIcon\":\"\",\"iconName\":\"\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriPMS\\\",\\\"url\\\":\\\"\\\",\\\"contentType\\\":\\\"image/png\\\",\\\"width\\\":19.5,\\\"height\\\":19.5,\\\"angle\\\":0,\\\"xoffset\\\":0,\\\"yoffset\\\":0}\"},\"filledDot\":{\"styleType\":\"esriSMSCircle\",\"color\":\"rgba(76, 115, 0, 255)\",\"size\":10,\"jsonSettings\":\"{\\\"type\\\":\\\"esriSMS\\\",\\\"style\\\":\\\"esriSMSCircle\\\",\\\"color\\\":[76,115,0,255],\\\"size\\\":10,\\\"angle\\\":0,\\\"xoffset\\\":0,\\\"yoffset\\\":0,\\\"outline\\\":{\\\"color\\\":[255,255,255,255],\\\"width\\\":1}}\"}},\"line\":{\"LineType\":\"esriSLSSolid\",\"width\":1,\"color\":\"rgba(115, 76, 0, 255)\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriSLS\\\",\\\"style\\\":\\\"esriSLSSolid\\\",\\\"color\\\":[115,76,0,255],\\\"width\\\":1}\"},\"polygon\":{\"LineType\":\"esriSLSSolid\",\"width\":1,\"lineColor\":\"rgba(115, 76, 0, 255)\",\"fillStyle\":\"esriSFSSolid\",\"fillColor\":\"rgba(115, 76, 0, 255)\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriSFS\\\",\\\"style\\\":\\\"esriSFSSolid\\\",\\\"color\\\":[115,76,0,255],\\\"outline\\\":{\\\"type\\\":\\\"esriSLS\\\",\\\"style\\\":\\\"esriSLSSolid\\\",\\\"color\\\":[110,110,110,255],\\\"width\\\":1}}\"}}"
+                },
+                "style": "esriSFSSolid",
+                "styleName": "",
+                "type": "esriSFS"
+              }
+            },
+            "type": "simple"
+          },
+          "eventTypes": [
+            "click"
+          ]
+        }
+      },
+      "useFeatureRenderer": true,
+      "joinInfo": {
+        "joinField": "",
+        "inField": "",
+        "dataSource": {
+          "request": {
+            "cache": true,
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "data": "",
+          "type": "API",
+          "params": {},
+          "token": {
+            "request": {
+              "cache": true,
+              "data": "",
+              "datatype": "json",
+              "type": "GET"
+            },
+            "path": "",
+            "fieldName": "",
+            "code": "",
+            "data": "",
+            "params": {}
+          }
+        }
+      },
+      "layerInfo": {
+        "identifier": "",
+        "tileMatrixSet": "",
+        "serviceMode": "RESTful",
+        "format": "",
+        "style": ""
+      },
+      "id": "yjdw",
+      "minScale": 0,
+      "showInLayerList": true,
+      "visible": true,
+      "maxScale": 0,
+      "index": 10,
+      "label": {
+        "symbol": {
+          "kerning": true,
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "yoffset": 0,
+          "haloSize": 1,
+          "xoffset": 0,
+          "haloColor": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "angle": 0,
+          "type": "esriTS",
+          "font": {
+            "size": "14px",
+            "weight": "bold",
+            "style": "none",
+            "family": "微软雅黑",
+            "decoration": "none"
+          }
+        },
+        "maxScale": 0,
+        "show": false,
+        "minScale": 0,
+        "labelExpressionInfo": {
+          "expression": ""
+        },
+        "labelPlacement": "below-center"
+      },
+      "tags": "",
+      "visibleLayers": [],
+      "popup": {
+        "yoffset": 0,
+        "show": false,
+        "width": 200,
+        "xoffset": 0,
+        "autoAdjust": true,
+        "theme": "default",
+        "title": "",
+        "content": "",
+        "height": 200
+      },
+      "serviceMode": "RESTful",
+      "visibleLayer": "",
+      "opacity": 1,
+      "dataSource": {
+        "path": "",
+        "request": {
+          "cache": true,
+          "datatype": "json",
+          "type": "GET"
+        },
+        "xField": "longitude",
+        "data": "../files/ae1bae74cba3462880e730270917fac5.json",
+        "yField": "latitude",
+        "zField": "height",
+        "params": {},
+        "type": "GeoJSON",
+        "url": "../files/ae1bae74cba3462880e730270917fac5.json",
+        "token": {
+          "path": "",
+          "request": {
+            "cache": true,
+            "data": "",
+            "datatype": "json",
+            "type": "GET"
+          },
+          "fieldName": "",
+          "code": "",
+          "data": "",
+          "params": {}
+        }
+      },
+      "geometryType": "polygon"
+    },
+    {
+      "renderer": {
+        "field": "OUTCOUNT",
+        "colorRamp": [
+          [
+            0.1,
+            [
+              55,
+              174,
+              242
+            ]
+          ],
+          [
+            33182.17007733333,
+            [
+              61,
+              194,
+              0
+            ]
+          ],
+          [
+            66364.24015466667,
+            [
+              60,
+              214,
+              224
+            ]
+          ],
+          [
+            99546.31023199999,
+            [
+              52,
+              0,
+              226
+            ]
+          ]
+        ],
+        "numberOfPoints": 12,
+        "maxDistance": 1000,
+        "type": "gradient",
+        "cellSize": 0.01
+      },
+      "code": "",
+      "displayName": "插值图",
+      "tooltip": {
+        "yoffset": 3,
+        "show": false,
+        "xoffset": 2,
+        "style": {
+          "backgroundColor": "rgba(0,0,0,0.5)",
+          "fontFamily": "微软雅黑",
+          "color": "rgba(255,255,255,1)",
+          "fontSize": "14px",
+          "textDecoration": "none",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "maxWidth": "120px"
+        },
+        "content": ""
+      },
+      "description": "",
+      "isLoadData": true,
+      "type": "IDWLayer",
+      "highlight": {
+        "template": "模板",
+        "模板": {
+          "renderer": {
+            "symbol": {
+              "esri": {
+                "outline": {
+                  "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                  ],
+                  "width": 1
+                },
+                "color": [
+                  76,
+                  115,
+                  0,
+                  255
+                ],
+                "size": 10,
+                "yoffset": 0,
+                "xoffset": 0,
+                "angle": 0,
+                "style": "esriSMSCircle",
+                "type": "esriSMS"
+              }
+            },
+            "type": "simple"
+          },
+          "eventTypes": [
+            "click"
+          ]
+        }
+      },
+      "useFeatureRenderer": true,
+      "joinInfo": {
+        "joinField": "",
+        "inField": "",
+        "dataSource": {
+          "request": {
+            "cache": true,
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "data": "",
+          "type": "API",
+          "params": {},
+          "token": {
+            "request": {
+              "cache": true,
+              "data": "",
+              "datatype": "json",
+              "type": "GET"
+            },
+            "path": "",
+            "fieldName": "",
+            "code": "",
+            "data": "",
+            "params": {}
+          }
+        }
+      },
+      "layerInfo": {
+        "identifier": "",
+        "tileMatrixSet": "",
+        "serviceMode": "RESTful",
+        "format": "",
+        "style": ""
+      },
+      "id": "idw",
+      "minScale": 0,
+      "border": {
+        "data": "",
+        "type": "GeoJSON"
+      },
+      "showInLayerList": true,
+      "visible": true,
+      "maxScale": 0,
+      "index": 9,
+      "label": {
+        "symbol": {
+          "kerning": true,
+          "color": [
+            151,
+            244,
+            11,
+            255
+          ],
+          "yoffset": 0,
+          "haloSize": 2,
+          "xoffset": 0,
+          "haloColor": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "angle": 0,
+          "type": "esriTS",
+          "font": {
+            "size": "14px",
+            "weight": "none",
+            "style": "none",
+            "family": "微软雅黑",
+            "decoration": "none"
+          }
+        },
+        "maxScale": 0,
+        "show": false,
+        "minScale": 0,
+        "labelExpressionInfo": {
+          "expression": ""
+        },
+        "labelPlacement": "below-center"
+      },
+      "tags": "",
+      "visibleLayers": [],
+      "popup": {
+        "yoffset": 0,
+        "show": false,
+        "width": 200,
+        "xoffset": 0,
+        "autoAdjust": true,
+        "theme": "default",
+        "title": "",
+        "content": "",
+        "height": 200
+      },
+      "serviceMode": "RESTful",
+      "visibleLayer": "",
+      "opacity": 1,
+      "dataSource": {
+        "path": "",
+        "request": {
+          "cache": true,
+          "datatype": "json",
+          "type": "GET"
+        },
+        "xField": "",
+        "data": "",
+        "yField": "",
+        "params": {},
+        "type": "API",
+        "url": "",
+        "token": {
+          "request": {
+            "cache": true,
+            "data": "",
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "fieldName": "",
+          "code": "",
+          "data": "",
+          "params": {}
+        }
+      },
+      "geometryType": "polygon"
+    },
+    {
+      "renderer": {
+        "template": "模板",
+        "模板": {
+          "general": {
+            "normal": {
+              "field": [
+                "level"
+              ],
+              "defaultSymbol": {
+                "esri": {
+                  "color": [
+                    115,
+                    76,
+                    0,
+                    255
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid",
+                  "type": "esriSLS"
+                }
+              },
+              "classBreakInfos": [
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        255,
+                        255,
+                        204,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.014,
+                  "alias": "0-0.014",
+                  "classMinValue": 0
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        255,
+                        237,
+                        160,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.028,
+                  "alias": "0.014-0.028",
+                  "classMinValue": 0.014
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        254,
+                        217,
+                        118,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.042,
+                  "alias": "0.028-0.042",
+                  "classMinValue": 0.028
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        254,
+                        178,
+                        76,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.056,
+                  "alias": "0.042-0.056",
+                  "classMinValue": 0.042
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        253,
+                        141,
+                        60,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.07,
+                  "alias": "0.056-0.07",
+                  "classMinValue": 0.056
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        252,
+                        78,
+                        42,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.084,
+                  "alias": "0.07-0.084",
+                  "classMinValue": 0.07
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        227,
+                        26,
+                        28,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.098,
+                  "alias": "0.084-0.098",
+                  "classMinValue": 0.084
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        189,
+                        0,
+                        38,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.112,
+                  "alias": "0.098-0.112",
+                  "classMinValue": 0.098
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        128,
+                        0,
+                        38,
+                        65025
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.126,
+                  "alias": "0.112-0.126",
+                  "classMinValue": 0.112
+                },
+                {
+                  "symbol": {
+                    "esri": {
+                      "color": [
+                        72,
+                        7,
+                        18,
+                        255
+                      ],
+                      "width": 1,
+                      "style": "esriSLSSolid",
+                      "type": "esriSLS"
+                    }
+                  },
+                  "classMaxValue": 0.14,
+                  "alias": "0.126-0.14",
+                  "classMinValue": 0.126
+                }
+              ],
+              "classNum": 10,
+              "type": "classBreaks"
+            },
+            "cluster": {
+              "renderer": {
+                "minValue": 0,
+                "field": "",
+                "defaultSymbol": {
+                  "esri": {
+                    "outline": {
+                      "color": [
+                        255,
+                        255,
+                        255,
+                        255
+                      ],
+                      "width": 1
+                    },
+                    "color": [
+                      76,
+                      115,
+                      0,
+                      255
+                    ],
+                    "size": 10,
+                    "yoffset": 0,
+                    "xoffset": 0,
+                    "angle": 0,
+                    "style": "esriSMSCircle",
+                    "type": "esriSMS"
+                  }
+                },
+                "classBreakInfos": [
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 50
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 100
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 200
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 9999
+                  }
+                ],
+                "type": "classBreaks"
+              },
+              "maxScale": 0,
+              "maxDistance": 100,
+              "label": {
+                "color": [
+                  78,
+                  78,
+                  78,
+                  255
+                ],
+                "yoffset": 0,
+                "haloSize": 1,
+                "xoffset": 0,
+                "haloColor": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "angle": 0,
+                "keining": true,
+                "type": "esriTS",
+                "font": {
+                  "size": "10px",
+                  "weight": "none",
+                  "style": "none",
+                  "family": "微软雅黑",
+                  "decoration": "none"
+                }
+              },
+              "enabled": false
+            }
+          },
+          "heatmap": {
+            "activeColored": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(99, 171, 102, 0.95) 32.29%, rgba(243, 226, 43, 0.95) 68.15%, rgba(254, 18, 3, 0.95) 100%)",
+            "maxPixelIntensity": 10,
+            "minPixelIntensity": 0,
+            "field": "",
+            "blurRadius": 6,
+            "colorStops": [
+              {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "ratio": 0
+              },
+              {
+                "color": [
+                  99,
+                  171,
+                  102,
+                  244
+                ],
+                "ratio": 0.3
+              },
+              {
+                "color": [
+                  243,
+                  226,
+                  43,
+                  242
+                ],
+                "ratio": 0.6
+              },
+              {
+                "color": [
+                  254,
+                  18,
+                  3,
+                  242
+                ],
+                "ratio": 0.9
+              }
+            ],
+            "type": "heatmap"
+          },
+          "renderer": "general"
+        }
+      },
+      "code": "",
+      "displayName": "等值线",
+      "tooltip": {
+        "yoffset": 3,
+        "show": true,
+        "xoffset": 2,
+        "style": {
+          "backgroundColor": "rgba(0,0,0,0.5)",
+          "fontFamily": "微软雅黑",
+          "color": "rgba(255,255,255,1)",
+          "fontSize": "14px",
+          "textDecoration": "none",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "maxWidth": "120px"
+        },
+        "content": "${level}"
+      },
+      "description": "",
+      "isLoadData": false,
+      "type": "Vector",
+      "highlight": {
+        "template": "模板",
+        "模板": {
+          "renderer": {
+            "symbol": {
+              "esri": {
+                "color": [
+                  115,
+                  76,
+                  0,
+                  255
+                ],
+                "stylePreviewImgUrl": "",
+                "width": 1,
+                "styleData": {
+                  "styleDesc": "",
+                  "styleType": "ESRI",
+                  "stylePreviewImgUrl": "",
+                  "geomType": "line",
+                  "styleName": "",
+                  "styleJson": "{\"description\":\"\",\"geometry\":\"line\",\"point\":{\"pointType\":\"filledDot\",\"image\":{\"uploadIcon\":\"\",\"iconName\":\"\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriPMS\\\",\\\"url\\\":\\\"\\\",\\\"contentType\\\":\\\"image/png\\\",\\\"width\\\":19.5,\\\"height\\\":19.5,\\\"angle\\\":0,\\\"xoffset\\\":0,\\\"yoffset\\\":0}\"},\"filledDot\":{\"styleType\":\"esriSMSCircle\",\"color\":\"rgba(76, 115, 0, 255)\",\"size\":10,\"jsonSettings\":\"{\\\"type\\\":\\\"esriSMS\\\",\\\"style\\\":\\\"esriSMSCircle\\\",\\\"color\\\":[76,115,0,255],\\\"size\\\":10,\\\"angle\\\":0,\\\"xoffset\\\":0,\\\"yoffset\\\":0,\\\"outline\\\":{\\\"color\\\":[255,255,255,255],\\\"width\\\":1}}\"}},\"line\":{\"LineType\":\"esriSLSSolid\",\"width\":1,\"color\":\"rgba(115, 76, 0, 255)\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriSLS\\\",\\\"style\\\":\\\"esriSLSSolid\\\",\\\"color\\\":[115,76,0,255],\\\"width\\\":1}\"},\"polygon\":{\"LineType\":\"esriSLSSolid\",\"width\":1,\"lineColor\":\"rgba(115, 76, 0, 255)\",\"fillStyle\":\"esriSFSSolid\",\"fillColor\":\"rgba(115, 76, 0, 255)\",\"jsonSettings\":\"{\\\"type\\\":\\\"esriSFS\\\",\\\"style\\\":\\\"esriSFSSolid\\\",\\\"color\\\":[115,76,0,255],\\\"outline\\\":{\\\"type\\\":\\\"esriSLS\\\",\\\"style\\\":\\\"esriSLSSolid\\\",\\\"color\\\":[110,110,110,255],\\\"width\\\":1}}\"}}"
+                },
+                "style": "esriSLSSolid",
+                "styleName": "",
+                "type": "esriSLS"
+              }
+            },
+            "type": "simple"
+          },
+          "eventTypes": [
+            "click"
+          ]
+        }
+      },
+      "useFeatureRenderer": true,
+      "joinInfo": {
+        "joinField": "",
+        "inField": "",
+        "dataSource": {
+          "request": {
+            "cache": true,
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "data": "",
+          "type": "API",
+          "params": {},
+          "token": {
+            "request": {
+              "cache": true,
+              "data": "",
+              "datatype": "json",
+              "type": "GET"
+            },
+            "path": "",
+            "fieldName": "",
+            "code": "",
+            "data": "",
+            "params": {}
+          }
+        }
+      },
+      "layerInfo": {
+        "identifier": "",
+        "tileMatrixSet": "",
+        "serviceMode": "RESTful",
+        "format": "",
+        "style": ""
+      },
+      "id": "contourLine",
+      "minScale": 0,
+      "showInLayerList": true,
+      "visible": false,
+      "maxScale": 0,
+      "index": 8,
+      "label": {
+        "symbol": {
+          "kerning": true,
+          "color": [
+            67,
+            71,
+            60,
+            255
+          ],
+          "yoffset": 0,
+          "haloSize": 2,
+          "xoffset": 0,
+          "haloColor": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "angle": 0,
+          "type": "esriTS",
+          "font": {
+            "size": "14px",
+            "weight": "bold",
+            "style": "none",
+            "family": "微软雅黑",
+            "decoration": "none"
+          }
+        },
+        "maxScale": 0,
+        "show": false,
+        "minScale": 0,
+        "labelExpressionInfo": {
+          "expression": "$feature.level"
+        },
+        "labelPlacement": "above-after"
+      },
+      "tags": "",
+      "visibleLayers": [],
+      "popup": {
+        "yoffset": 0,
+        "show": false,
+        "width": 200,
+        "xoffset": 0,
+        "autoAdjust": true,
+        "theme": "default",
+        "title": "",
+        "content": "",
+        "height": 200
+      },
+      "serviceMode": "RESTful",
+      "visibleLayer": "",
+      "opacity": 1,
+      "dataSource": {
+        "path": "",
+        "request": {
+          "cache": true,
+          "datatype": "json",
+          "type": "GET"
+        },
+        "xField": "pointLongitude",
+        "data": "https://stfs.sthj.fs.gdgov.cn/simulated_geojson_file/${lineFileName}.json",
+        "yField": "pointLatitude",
+        "zField": "height",
+        "params": {},
+        "type": "GeoJSON",
+        "url": "https://stfs.sthj.fs.gdgov.cn/simulated_geojson_file/${lineFileName}.json",
+        "token": {
+          "path": "",
+          "request": {
+            "cache": true,
+            "data": "",
+            "datatype": "json",
+            "type": "GET"
+          },
+          "fieldName": "",
+          "code": "",
+          "data": "",
+          "params": {}
+        }
+      },
+      "geometryType": "line"
+    },
+    {
+      "renderer": {
+        "template": "模板",
+        "模板": {
+          "general": {
+            "normal": {
+              "symbol": {
+                "esri": {
+                  "outline": {
+                    "color": [
+                      255,
+                      255,
+                      255,
+                      255
+                    ],
+                    "width": 1
+                  },
+                  "color": [
+                    76,
+                    115,
+                    0,
+                    255
+                  ],
+                  "size": 10,
+                  "yoffset": 0,
+                  "xoffset": 0,
+                  "angle": 0,
+                  "style": "esriSMSCircle",
+                  "type": "esriSMS"
+                }
+              },
+              "type": "simple"
+            },
+            "cluster": {
+              "renderer": {
+                "minValue": 0,
+                "field": "",
+                "defaultSymbol": {
+                  "esri": {
+                    "outline": {
+                      "color": [
+                        255,
+                        255,
+                        255,
+                        255
+                      ],
+                      "width": 1
+                    },
+                    "color": [
+                      76,
+                      115,
+                      0,
+                      255
+                    ],
+                    "size": 10,
+                    "yoffset": 0,
+                    "xoffset": 0,
+                    "angle": 0,
+                    "style": "esriSMSCircle",
+                    "type": "esriSMS"
+                  }
+                },
+                "classBreakInfos": [
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 50
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 100
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 200
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 9999
+                  }
+                ],
+                "type": "classBreaks"
+              },
+              "maxScale": 0,
+              "maxDistance": 100,
+              "label": {
+                "color": [
+                  78,
+                  78,
+                  78,
+                  255
+                ],
+                "yoffset": 0,
+                "haloSize": 1,
+                "xoffset": 0,
+                "haloColor": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "angle": 0,
+                "keining": true,
+                "type": "esriTS",
+                "font": {
+                  "size": "10px",
+                  "weight": "none",
+                  "style": "none",
+                  "family": "微软雅黑",
+                  "decoration": "none"
+                }
+              },
+              "enabled": false
+            }
+          },
+          "heatmap": {
+            "activeColored": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(99, 171, 102, 0.95) 32.29%, rgba(243, 226, 43, 0.95) 68.15%, rgba(254, 18, 3, 0.95) 100%)",
+            "maxPixelIntensity": 10,
+            "minPixelIntensity": 0,
+            "field": "",
+            "blurRadius": 6,
+            "colorStops": [
+              {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "ratio": 0
+              },
+              {
+                "color": [
+                  99,
+                  171,
+                  102,
+                  244
+                ],
+                "ratio": 0.3
+              },
+              {
+                "color": [
+                  243,
+                  226,
+                  43,
+                  242
+                ],
+                "ratio": 0.6
+              },
+              {
+                "color": [
+                  254,
+                  18,
+                  3,
+                  242
+                ],
+                "ratio": 0.9
+              }
+            ],
+            "type": "heatmap"
+          },
+          "renderer": "general"
+        }
+      },
+      "code": "",
+      "displayName": "分析点",
+      "tooltip": {
+        "yoffset": 3,
+        "show": false,
+        "xoffset": 2,
+        "style": {
+          "backgroundColor": "rgba(0,0,0,0.5)",
+          "fontFamily": "微软雅黑",
+          "color": "rgba(255,255,255,1)",
+          "fontSize": "14px",
+          "textDecoration": "none",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "maxWidth": "120px"
+        },
+        "content": ""
+      },
+      "description": "",
+      "isLoadData": true,
+      "type": "Vector",
+      "highlight": {
+        "template": "模板",
+        "模板": {
+          "renderer": {
+            "symbol": {
+              "esri": {
+                "outline": {
+                  "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                  ],
+                  "width": 1
+                },
+                "color": [
+                  76,
+                  115,
+                  0,
+                  255
+                ],
+                "size": 10,
+                "yoffset": 0,
+                "xoffset": 0,
+                "angle": 0,
+                "style": "esriSMSCircle",
+                "type": "esriSMS"
+              }
+            },
+            "type": "simple"
+          },
+          "eventTypes": [
+            "click"
+          ]
+        }
+      },
+      "useFeatureRenderer": true,
+      "joinInfo": {
+        "joinField": "",
+        "inField": "",
+        "dataSource": {
+          "request": {
+            "cache": true,
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "data": "",
+          "type": "API",
+          "params": {},
+          "token": {
+            "request": {
+              "cache": true,
+              "data": "",
+              "datatype": "json",
+              "type": "GET"
+            },
+            "path": "",
+            "fieldName": "",
+            "code": "",
+            "data": "",
+            "params": {}
+          }
+        }
+      },
+      "layerInfo": {
+        "identifier": "",
+        "tileMatrixSet": "",
+        "serviceMode": "RESTful",
+        "format": "",
+        "style": ""
+      },
+      "id": "analysisPoint",
+      "minScale": 0,
+      "showInLayerList": true,
+      "visible": false,
+      "maxScale": 0,
+      "index": 4,
+      "label": {
+        "symbol": {
+          "kerning": true,
+          "color": [
+            151,
+            244,
+            11,
+            255
+          ],
+          "yoffset": 0,
+          "haloSize": 2,
+          "xoffset": 0,
+          "haloColor": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "angle": 0,
+          "type": "esriTS",
+          "font": {
+            "size": "14px",
+            "weight": "none",
+            "style": "none",
+            "family": "微软雅黑",
+            "decoration": "none"
+          }
+        },
+        "maxScale": 0,
+        "show": false,
+        "minScale": 0,
+        "labelExpressionInfo": {
+          "expression": ""
+        },
+        "labelPlacement": "below-center"
+      },
+      "tags": "",
+      "visibleLayers": [],
+      "popup": {
+        "yoffset": 0,
+        "show": false,
+        "width": 200,
+        "xoffset": 0,
+        "autoAdjust": true,
+        "theme": "default",
+        "title": "",
+        "content": "",
+        "height": 200
+      },
+      "serviceMode": "RESTful",
+      "visibleLayer": "",
+      "opacity": 1,
+      "dataSource": {
+        "path": "",
+        "request": {
+          "features": [],
+          "type": "FeatureCollection"
+        },
+        "xField": "pointLongitude",
+        "data": {
+          "features": [
+            {
+              "geometry": {
+                "coordinates": [
+                  695115.3552999999,
+                  2566663.5293000005
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 1,
+                "value": 0.02
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  695022.7510000002,
+                  2566364.5494999997
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 2,
+                "value": 0.03
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  695136.5219999999,
+                  2566544.466499999
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 3,
+                "value": 0.018
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  694842.8339,
+                  2566568.279100001
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 4,
+                "value": 0.2
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  695456.6684999997,
+                  2566287.8202
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 5,
+                "value": 0.4
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  695543.9812000003,
+                  2566705.8627000004
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 6,
+                "value": 0.6
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  695340.2516000001,
+                  2566777.3003000002
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 7,
+                "value": 0.5
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  695557.2104000002,
+                  2566510.0705999993
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 8,
+                "value": 0.435
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  695184.1470999997,
+                  2566205.7992000002
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 9,
+                "value": 0.145
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  695416.9808999998,
+                  2566081.4448000006
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 10,
+                "value": 0.168
+              }
+            },
+            {
+              "geometry": {
+                "coordinates": [
+                  694853.4172999999,
+                  2566216.3825000003
+                ],
+                "type": "Point"
+              },
+              "type": "Feature",
+              "properties": {
+                "OBJECTID": 11,
+                "value": 0.345
+              }
+            }
+          ],
+          "type": "FeatureCollection"
+        },
+        "yField": "pointLatitude",
+        "zField": "height",
+        "params": {},
+        "type": "GeoJSON",
+        "url": "",
+        "token": {
+          "path": "",
+          "request": {
+            "cache": true,
+            "data": "",
+            "datatype": "json",
+            "type": "GET"
+          },
+          "fieldName": "",
+          "code": "",
+          "data": "",
+          "params": {}
+        }
+      },
+      "geometryType": "point"
+    },
+    {
+      "renderer": {
+        "template": "模板",
+        "模板": {
+          "general": {
+            "normal": {
+              "symbol": {
+                "esri": {
+                  "yoffset": 0,
+                  "width": 30,
+                  "xoffset": 0,
+                  "angle": 0,
+                  "type": "esriPMS",
+                  "contentType": "image/png",
+                  "url": "../icons/5f79e4067a85448aaeea7d4534cec36c_地下水采样点.png",
+                  "height": 30
+                }
+              },
+              "type": "simple"
+            },
+            "cluster": {
+              "renderer": {
+                "minValue": 0,
+                "field": "",
+                "defaultSymbol": {
+                  "esri": {
+                    "outline": {
+                      "color": [
+                        255,
+                        255,
+                        255,
+                        255
+                      ],
+                      "width": 1
+                    },
+                    "color": [
+                      76,
+                      115,
+                      0,
+                      255
+                    ],
+                    "size": 10,
+                    "yoffset": 0,
+                    "xoffset": 0,
+                    "angle": 0,
+                    "style": "esriSMSCircle",
+                    "type": "esriSMS"
+                  }
+                },
+                "classBreakInfos": [
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 50
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 100
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 200
+                  },
+                  {
+                    "symbol": {
+                      "esri": {
+                        "outline": {
+                          "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                          ],
+                          "width": 1
+                        },
+                        "color": [
+                          76,
+                          115,
+                          0,
+                          255
+                        ],
+                        "size": 10,
+                        "yoffset": 0,
+                        "xoffset": 0,
+                        "angle": 0,
+                        "style": "esriSMSCircle",
+                        "type": "esriSMS"
+                      }
+                    },
+                    "classMaxValue": 9999
+                  }
+                ],
+                "type": "classBreaks"
+              },
+              "maxScale": 0,
+              "maxDistance": 100,
+              "label": {
+                "color": [
+                  78,
+                  78,
+                  78,
+                  255
+                ],
+                "yoffset": 0,
+                "haloSize": 1,
+                "xoffset": 0,
+                "haloColor": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "angle": 0,
+                "keining": true,
+                "type": "esriTS",
+                "font": {
+                  "size": "10px",
+                  "weight": "none",
+                  "style": "none",
+                  "family": "微软雅黑",
+                  "decoration": "none"
+                }
+              },
+              "enabled": false
+            }
+          },
+          "heatmap": {
+            "activeColored": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(99, 171, 102, 0.95) 32.29%, rgba(243, 226, 43, 0.95) 68.15%, rgba(254, 18, 3, 0.95) 100%)",
+            "maxPixelIntensity": 10,
+            "minPixelIntensity": 0,
+            "field": "",
+            "blurRadius": 6,
+            "colorStops": [
+              {
+                "color": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "ratio": 0
+              },
+              {
+                "color": [
+                  99,
+                  171,
+                  102,
+                  244
+                ],
+                "ratio": 0.3
+              },
+              {
+                "color": [
+                  243,
+                  226,
+                  43,
+                  242
+                ],
+                "ratio": 0.6
+              },
+              {
+                "color": [
+                  254,
+                  18,
+                  3,
+                  242
+                ],
+                "ratio": 0.9
+              }
+            ],
+            "type": "heatmap"
+          },
+          "renderer": "general"
+        }
+      },
+      "code": "",
+      "displayName": "地下水站点",
+      "tooltip": {
+        "yoffset": 3,
+        "show": false,
+        "xoffset": 2,
+        "style": {
+          "backgroundColor": "rgba(0,0,0,0.5)",
+          "fontFamily": "微软雅黑",
+          "color": "rgba(255,255,255,1)",
+          "fontSize": "14px",
+          "textDecoration": "none",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "maxWidth": "120px"
+        },
+        "content": ""
+      },
+      "description": "",
+      "isLoadData": true,
+      "type": "Vector",
+      "highlight": {
+        "template": "模板",
+        "模板": {
+          "renderer": {
+            "symbol": {
+              "esri": {
+                "outline": {
+                  "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                  ],
+                  "width": 1
+                },
+                "color": [
+                  76,
+                  115,
+                  0,
+                  255
+                ],
+                "size": 10,
+                "yoffset": 0,
+                "xoffset": 0,
+                "angle": 0,
+                "style": "esriSMSCircle",
+                "type": "esriSMS"
+              }
+            },
+            "type": "simple"
+          },
+          "eventTypes": [
+            "click"
+          ]
+        }
+      },
+      "useFeatureRenderer": true,
+      "joinInfo": {
+        "joinField": "",
+        "inField": "",
+        "dataSource": {
+          "request": {
+            "cache": true,
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "data": "",
+          "type": "API",
+          "params": {},
+          "token": {
+            "request": {
+              "cache": true,
+              "data": "",
+              "datatype": "json",
+              "type": "GET"
+            },
+            "path": "",
+            "fieldName": "",
+            "code": "",
+            "data": "",
+            "params": {}
+          }
+        }
+      },
+      "layerInfo": {
+        "identifier": "",
+        "tileMatrixSet": "",
+        "serviceMode": "RESTful",
+        "format": "",
+        "style": ""
+      },
+      "id": "waterStation",
+      "minScale": 0,
+      "showInLayerList": true,
+      "visible": true,
+      "maxScale": 0,
+      "index": 3,
+      "label": {
+        "symbol": {
+          "kerning": true,
+          "color": [
+            151,
+            244,
+            11,
+            255
+          ],
+          "yoffset": 0,
+          "haloSize": 2,
+          "xoffset": 0,
+          "haloColor": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "angle": 0,
+          "type": "esriTS",
+          "font": {
+            "size": "14px",
+            "weight": "none",
+            "style": "none",
+            "family": "微软雅黑",
+            "decoration": "none"
+          }
+        },
+        "maxScale": 0,
+        "show": false,
+        "minScale": 0,
+        "labelExpressionInfo": {
+          "expression": ""
+        },
+        "labelPlacement": "below-center"
+      },
+      "tags": "",
+      "visibleLayers": [],
+      "popup": {
+        "yoffset": 0,
+        "show": false,
+        "width": 200,
+        "xoffset": 0,
+        "autoAdjust": true,
+        "theme": "default",
+        "title": "",
+        "content": "",
+        "height": 200
+      },
+      "serviceMode": "RESTful",
+      "visibleLayer": "",
+      "opacity": 1,
+      "dataSource": {
+        "path": "data",
+        "request": {
+          "cache": true,
+          "datatype": "json",
+          "type": "GET"
+        },
+        "xField": "LONGITUDE",
+        "data": "https://stfs.sthj.fs.gdgov.cn/service/serviceinterface/search/run.action?interfaceId=ac8648a2d2ae5393969567d55cb8fcb9&token=dcp",
+        "yField": "LATITUDE",
+        "zField": "height",
+        "params": {
+          "GROUNDWATER_ID": "B8250D915F9EB211F9AC69B4B6AAFD7F"
+        },
+        "type": "API",
+        "token": {
+          "request": {
+            "cache": true,
+            "data": "",
+            "datatype": "json",
+            "type": "GET"
+          },
+          "path": "",
+          "fieldName": "",
+          "code": "",
+          "data": "",
+          "params": {}
+        }
+      },
+      "geometryType": "point"
+    }
+  ]
+}

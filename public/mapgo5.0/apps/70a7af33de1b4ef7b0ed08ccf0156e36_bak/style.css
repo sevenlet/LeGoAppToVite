@@ -1,0 +1,81 @@
+/* 放大、缩小按钮的样式 */
+.jimu-widget-zoomslider.vertical .zoom {
+  padding-top: 1px;
+  color: #fff;
+  text-shadow: 0px 0px 5px #79DBA4;
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/fe179882fe384ec3b2c7aa737eb0c58d_button-bg.png') center / 100% 100% no-repeat;
+}
+.jimu-widget-zoomslider.vertical .zoom:hover {
+  text-shadow: 0px 0px 5px #FFEFC9;
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/1e4e6a191c2b46958ff2b0064b5d5d20_button-bg-hover.png') center / 100% 100% no-repeat;
+}
+
+/* 图层切换按钮样式 */
+.jimu-widget-mapswicher.jimu-widget {
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/fe179882fe384ec3b2c7aa737eb0c58d_button-bg.png') center / 100% 100% no-repeat;
+}
+.jimu-widget-mapswicher.jimu-widget:hover {
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/1e4e6a191c2b46958ff2b0064b5d5d20_button-bg-hover.png') center / 100% 100% no-repeat;
+}
+.jimu-widget-mapswicher.jimu-widget .place-holder {
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/a5b29647b71a4c12a6b0dc8fe2d9e4fd_under-switch.png') center / 100% 100% no-repeat;
+}
+.jimu-widget-mapswicher.jimu-widget .place-holder:hover {
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/b1d6cb0022a946f9a401288e778c77b3_under-switch-hover.png') center / 100% 100% no-repeat;
+}
+
+/* 默认范围（home）按钮样式 */
+.claro .jimu-widget-homebutton {
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/fe179882fe384ec3b2c7aa737eb0c58d_button-bg.png') center / 100% 100% no-repeat;
+}
+.claro .jimu-widget-homebutton:hover {
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/1e4e6a191c2b46958ff2b0064b5d5d20_button-bg-hover.png') center / 100% 100% no-repeat;
+}
+.claro .jimu-widget-homebutton.jimu-widget .HomeButton .home {
+  background-color: transparent;
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/1197f66d175d43549b6ef9cab63acc49_home.png') center / 100% 100% no-repeat;
+}
+.claro .jimu-widget-homebutton.jimu-widget .HomeButton .home:hover {
+  background-color: transparent;
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/61ab04e0ca0145adb9458e9974a468a7_home-hover.png') center / 100% 100% no-repeat;
+}
+.claro .jimu-widget-homebutton .HomeButton .home::before {
+  content: '';
+}
+
+/* 图例样式 */
+.legend {
+  border: 1px solid #158647 !important;
+  border-radius: 12px !important;
+  background: rgba(6, 18, 8, 0.5) !important;
+}
+.legend .legend-title {
+  height: 42px;
+  box-sizing: border-box;
+  border-width: 0px 0px 1px 0px;
+  border-style: solid;
+  border-image: linear-gradient(270deg, rgba(21,134,71,0.00) 0%, #158647 51%, rgba(21,134,71,0.00) 100%) 0 0 1 0;
+}
+
+.legend .legend-title span {
+  line-height: 43px;
+  font-family: MicrosoftYaHei;
+  font-weight: bold;
+  font-size: 16px;
+  color: #FFFFFF;
+  text-shadow: 0px 0px 6px rgba(17, 214, 104, 0.62);
+}
+
+.legend .legend-toggle {
+  margin-top: 12px;
+  background: url('/mapgo5.0/icons/2f7ea067b2164274b09f29d8258c9af1/934b5866216b408ab6d30c350b1885d2_arrow-icon.png') no-repeat center center;
+}
+
+.legend .legend-main {
+  padding: 0px 15px 6px 15px;
+}
+
+.legend .legend-main .title {
+  font-size: 14px;
+  color: #56FBA0;
+}

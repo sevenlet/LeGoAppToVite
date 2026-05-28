@@ -1,0 +1,179 @@
+#ELegend_ELegend{
+  transform: scale(0.7);
+  transform-origin: bottom right;
+}
+/* 绿色样式-start */
+/* 放大、缩小按钮的样式 */
+.ths-green.jimu-widget-zoomslider div{
+  padding-top: 1px;
+  color: #fff;
+  text-shadow: 0px 0px 5px #79DBA4;
+  background: url('/mapgo5.0/icons/bbc41311e94e4d16a658f7d9f4b9c76a_fe179882fe384ec3b2c7aa737eb0c58d_button-bg.png') center / 100% 100% no-repeat;
+}
+.ths-green.jimu-widget-zoomslider div:hover {
+  text-shadow: 0px 0px 5px #FFEFC9;
+  background: url('/mapgo5.0/icons/c0814cd7262943a3b57a7ca2db78d46f_1e4e6a191c2b46958ff2b0064b5d5d20_button-bg-hover.png') center / 100% 100% no-repeat;
+}
+
+/* 图层切换按钮样式 */
+.ths-green.jimu-widget-mapswicher{
+  background: url('/mapgo5.0/icons/bbc41311e94e4d16a658f7d9f4b9c76a_fe179882fe384ec3b2c7aa737eb0c58d_button-bg.png') center / 100% 100% no-repeat;
+}
+.ths-green.jimu-widget-mapswicher:hover {
+  background: url('/mapgo5.0/icons/c0814cd7262943a3b57a7ca2db78d46f_1e4e6a191c2b46958ff2b0064b5d5d20_button-bg-hover.png') center / 100% 100% no-repeat;
+}
+.ths-green.jimu-widget-mapswicher.jimu-widget .place-holder {
+  background: url('/mapgo5.0/icons/0da8445727af4ecebbf70c60c5951045_a5b29647b71a4c12a6b0dc8fe2d9e4fd_under-switch.png') center / 100% 100% no-repeat;
+}
+.ths-green.jimu-widget-mapswicher.jimu-widget .place-holder:hover {
+  background: url('/mapgo5.0/icons/96761fd6cb7648b6bc40d7c57829785e_b1d6cb0022a946f9a401288e778c77b3_under-switch-hover.png') center / 100% 100% no-repeat;
+}
+
+/* 默认范围（home）按钮样式 */
+.ths-green.jimu-widget-homebutton{
+  background: url('/mapgo5.0/icons/bbc41311e94e4d16a658f7d9f4b9c76a_fe179882fe384ec3b2c7aa737eb0c58d_button-bg.png') center / 100% 100% no-repeat;
+}
+.ths-green.jimu-widget-homebutton:hover {
+  background: url('/mapgo5.0/icons/c0814cd7262943a3b57a7ca2db78d46f_1e4e6a191c2b46958ff2b0064b5d5d20_button-bg-hover.png') center / 100% 100% no-repeat;
+}
+.ths-green.jimu-widget-homebutton.jimu-widget .HomeButton .home {
+  background-color: transparent;
+  background: url('/mapgo5.0/icons/5dff1f690fb94cae894975df56142ea6_1197f66d175d43549b6ef9cab63acc49_home.png') center / 100% 100% no-repeat;
+}
+.ths-green.jimu-widget-homebutton.jimu-widget .HomeButton .home:hover {
+  background-color: transparent;
+  background: url('/mapgo5.0/icons/6b21b4c0074b47ffbe77a140bc07c524_61ab04e0ca0145adb9458e9974a468a7_home-hover.png') center / 100% 100% no-repeat;
+}
+.ths-green.jimu-widget-homebutton .HomeButton .home::before {
+  content: '';
+}
+
+/* 图例样式 */
+.ths-green.legend {
+  border: 1px solid #158647 !important;
+  border-radius: 12px !important;
+  background: rgba(6, 18, 8, 0.5) !important;
+}
+.ths-green.legend .legend-title {
+  height: 42px;
+  box-sizing: border-box;
+  border-width: 0px 0px 1px 0px;
+  border-style: solid;
+  border-image: linear-gradient(270deg, rgba(21,134,71,0.00) 0%, #158647 51%, rgba(21,134,71,0.00) 100%) 0 0 1 0;
+}
+
+.ths-green.legend .legend-title span {
+  line-height: 43px;
+  font-family: MicrosoftYaHei;
+  font-weight: bold;
+  font-size: 16px;
+  color: #FFFFFF;
+  text-shadow: 0px 0px 6px rgba(17, 214, 104, 0.62);
+}
+
+.ths-green.legend .legend-toggle {
+  margin-top: 12px;
+  background: url('/mapgo5.0/icons/1dbf5efc006a42a29b56a986ef9d3de9_934b5866216b408ab6d30c350b1885d2_arrow-icon.png') no-repeat center center;
+}
+
+.ths-green.legend .legend-main {
+  padding: 0px 15px 6px 15px;
+}
+
+.ths-green.legend .legend-main .title {
+  font-size: 14px;
+  color: #56FBA0;
+}
+/* 绿色样式-end */
+
+/* 蓝色样式-start */
+/* 放大、缩小按钮的样式 */
+.ths-blue.jimu-widget-zoomslider div{
+  padding-top: 1px;
+  color: #fff;
+  text-shadow: 0px 0px 5px #79DBA4;
+  background: url('/mapgo5.0/icons/195cc397966740dfbaa485927a97562e_button-bg-blue.png') center / 100% 100% no-repeat;
+}
+.ths-blue.jimu-widget-zoomslider div:hover {
+  text-shadow: 0px 0px 5px #FFEFC9;
+  background: url('/mapgo5.0/icons/c0814cd7262943a3b57a7ca2db78d46f_1e4e6a191c2b46958ff2b0064b5d5d20_button-bg-hover.png') center / 100% 100% no-repeat;
+}
+
+/* 图层切换按钮样式 */
+.ths-blue.jimu-widget-mapswicher{
+  background: url('/mapgo5.0/icons/195cc397966740dfbaa485927a97562e_button-bg-blue.png') center / 100% 100% no-repeat;
+}
+.ths-blue.jimu-widget-mapswicher:hover {
+  background: url('/mapgo5.0/icons/c0814cd7262943a3b57a7ca2db78d46f_1e4e6a191c2b46958ff2b0064b5d5d20_button-bg-hover.png') center / 100% 100% no-repeat;
+}
+.ths-blue.jimu-widget-mapswicher.jimu-widget .place-holder {
+  background: url('/mapgo5.0/icons/0da8445727af4ecebbf70c60c5951045_a5b29647b71a4c12a6b0dc8fe2d9e4fd_under-switch.png') center / 100% 100% no-repeat;
+}
+.ths-blue.jimu-widget-mapswicher.jimu-widget .place-holder:hover {
+  background: url('/mapgo5.0/icons/96761fd6cb7648b6bc40d7c57829785e_b1d6cb0022a946f9a401288e778c77b3_under-switch-hover.png') center / 100% 100% no-repeat;
+}
+
+/* 默认范围（home）按钮样式 */
+.ths-blue.jimu-widget-homebutton{
+  background: url('/mapgo5.0/icons/195cc397966740dfbaa485927a97562e_button-bg-blue.png') center / 100% 100% no-repeat;
+}
+.ths-blue.jimu-widget-homebutton:hover {
+  background: url('/mapgo5.0/icons/c0814cd7262943a3b57a7ca2db78d46f_1e4e6a191c2b46958ff2b0064b5d5d20_button-bg-hover.png') center / 100% 100% no-repeat;
+}
+.ths-blue.jimu-widget-homebutton.jimu-widget .HomeButton .home {
+  background-color: transparent;
+  background: url('/mapgo5.0/icons/5dff1f690fb94cae894975df56142ea6_1197f66d175d43549b6ef9cab63acc49_home.png') center / 100% 100% no-repeat;
+}
+.ths-blue.jimu-widget-homebutton.jimu-widget .HomeButton .home:hover {
+  background-color: transparent;
+  background: url('/mapgo5.0/icons/6b21b4c0074b47ffbe77a140bc07c524_61ab04e0ca0145adb9458e9974a468a7_home-hover.png') center / 100% 100% no-repeat;
+}
+.ths-blue.jimu-widget-homebutton .HomeButton .home::before {
+  content: '';
+}
+
+/* 图例样式 */
+.ths-blue.legend {
+  border: 1px solid #2EAEFD !important;
+  border-radius: 12px !important;
+  background: rgba(0,70,179, 0.5) !important;
+}
+.ths-blue.legend .legend-title {
+  height: 42px;
+  box-sizing: border-box;
+  border-width: 0px 0px 1px 0px;
+  border-style: solid;
+  border-image: linear-gradient(270deg, rgba(21,134,71,0.00) 0%, #2EAEFD 51%, rgba(21,134,71,0.00) 100%) 0 0 1 0;
+}
+
+.ths-blue.legend .legend-title span {
+  line-height: 43px;
+  font-family: MicrosoftYaHei;
+  font-weight: bold;
+  font-size: 16px;
+  color: #FFFFFF;
+  text-shadow: 0px 0px 6px rgba(0,70,179, 0.62);
+}
+
+.ths-blue.legend .legend-toggle {
+  margin-top: 12px;
+  background: url('/mapgo5.0/icons/1dbf5efc006a42a29b56a986ef9d3de9_934b5866216b408ab6d30c350b1885d2_arrow-icon.png') no-repeat center center;
+}
+
+.ths-blue.legend .legend-main {
+  padding: 0px 15px 6px 15px;
+}
+
+.ths-blue.legend .legend-main .title {
+  font-size: 14px;
+  color: #00FFFF;
+}
+/* 蓝色样式-end */
+#map_普通地图 {
+  filter: url('#x-rays') brightness(1) contrast(1.8) grayscale(0) hue-rotate(0) opacity(1) saturate(0.4) sepia(0) invert(0);
+}
+
+/* 解决有时微件会有一个字比较多的提示的问题 */
+div[aria-label]:hover:after {
+  display: none;
+}
